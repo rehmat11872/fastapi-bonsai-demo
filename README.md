@@ -10,6 +10,11 @@ The demo implements a simple user management system where users are stored and a
 - Fast lookups and insertions
 - Memory-efficient storage structures
 
+- @gpt5
+- @sonnet
+- @grok
+- @gpro
+
 
    ```bash
 npm install -g @bonsai-ai/cli
